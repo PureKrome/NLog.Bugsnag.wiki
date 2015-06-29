@@ -12,4 +12,4 @@ Q: So this means I log/record any errors/exceptions to bugsnag?
 A: Yes.
 
 Q: Ok, how?
-A: Please refer to the target schema.
+A: Please refer to the [target schema](https://github.com/PureKrome/NLog.Bugsnag/wiki/Target-Schema).
