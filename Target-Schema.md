@@ -6,12 +6,17 @@
     <add assembly="nlog.bugsnag"/>
 </extensions>
 
-<!-- The actual target info -->
-<target xsi:type="Bugsnag"
-        ApiKey="asasdas"
-        ReleaseStage="localhost"
-        MetaDataTab="Some Tab"
-        EndPoint="http://localhost:8181/"/>
+<!-- NOTE: turn on async for better performance :) -->
+<targets async="true">
+
+    <!-- The actual target info -->
+    <target xsi:type="Bugsnag"
+            ApiKey="asasdas"
+            ReleaseStage="localhost"
+            MetaDataTab="Some Tab"
+            EndPoint="http://localhost:8181/"/>
+
+</targets>
 
 <!-- When do we log things to bugsnag? -->
 <rules>
